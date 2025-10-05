@@ -9,3 +9,5 @@
 [How to make a market?](https://github.com/InternetX-browser/ix-sitec/wiki/How-to-make-a-market%3F)
 
 [How to make a text template?](https://github.com/InternetX-browser/ix-sitec/wiki/How-to-make-a-text-template%3F)
+
+[How to make a game (With Cats)](https://github.com/InternetX-browser/ix-sitec/wiki/How-to-make-a-game-(With-Cats))
