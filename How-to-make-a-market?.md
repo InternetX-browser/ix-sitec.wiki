@@ -6,6 +6,7 @@ For make a market you need to make first this JavaScript file on the site creato
 > The <letter> is not a programming parameter, it's a tip for know.
 
 ```javascript
+<!DOCTYPE js-market-config>
 enableMarket(1);
 products:{
 a:[title:"<your product title>" amount:"29,currency,"USD""]
