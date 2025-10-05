@@ -2,6 +2,12 @@
 
 For make a text template you need to write this code on JavaScript on the site editor:
 
+> [!NOTE]
+> The <letter> is not a programming parameter, it's a tip for know.
+
+> [!WARNING]
+> Text template is a text box. Text boxes are a place for write text.
+
 ```javascript
 // This is not a real JavaScript, is a custom JavaScript.
 <!DOCTYPE js-css-program>
