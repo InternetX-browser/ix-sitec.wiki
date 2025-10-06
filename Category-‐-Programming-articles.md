@@ -8,6 +8,6 @@
 # List to the category's pages
 
 - [x] a
-- [ ] b
+- [ ] [b](https://github.com/InternetX-browser/ix-sitec/wiki/Category-%E2%80%90-Programming-articles-%E2%80%90-b)
 - [ ] c
 
