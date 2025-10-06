@@ -78,6 +78,9 @@ And on the HTML:
 
 ### Titles
 
+> [!NOTE]
+> Titles can be have fonts. You can see fonts on the "Texts".
+
 For make a title you have special titles. Titles on this table:
 
 | Code | Preview          | Functions |
