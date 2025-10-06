@@ -69,7 +69,7 @@ container_center: 1;
 container_font: 0;
 container_title2: id,404 text,code,4.space.0.space.4;
 container_text: id,orig text,You.space.failed.space.in.space.a.space.page;
-container_title3: id,xd text,Don.updot.t.space..code /spawnpoint..space.here.warn_signal.;
+container_title3: id,xd text,Don.updot.t.space.type..code /spawnpoint..space.here.warn_signal.;
 background_color: #fff;
 }
 ```
