@@ -3,7 +3,7 @@
 To use the InternetX site creator you need to know HTML or JavaScript. Example with HTML:
 
 ```html
-<!DOCTYPE html>
+<!DOCTYPE page>
 <body style="background-image: url(https://learn.microsoft.com/en-us/windows/win32/lwef/images/searchhandler1.jpg)">
 <div class="home" align="center">
 <h1>My super magic page!</h1>
